@@ -1,0 +1,354 @@
+/* General */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    text-align: center;
+}
+
+/* Navbar */
+nav {
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+}
+nav .logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav ul li a:hover {
+    color: #ffcc00;
+}
+.nav-buttons button {
+    margin-left: 10px;
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.nav-buttons button:first-child { background-color: #28a745; color: white; }
+.nav-buttons button:first-child:hover { background-color: #218838; }
+.nav-buttons button:last-child { background-color: #007bff; color: white; }
+.nav-buttons button:last-child:hover { background-color: #0056b3; }
+
+/* Sections */
+section {
+    padding: 60px 20px;
+}
+
+/* Home */
+#home {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+}
+#home img {
+    width: 400px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* About */
+#about {
+    background-color: #ffe6e6;
+}
+#about img {
+    width: 400px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* Services */
+#services {
+    background-color: #e6f7ff;
+}
+.service-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: translateY(-10px);
+}
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Contact */
+#contact {
+    background-color: #fff0e6;
+}
+#contact button {
+    padding: 12px 25px;
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#contact button:hover {
+    background-color: #e65c00;
+}/* General */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #f0f2f5;
+}
+
+/* Navbar */
+nav {
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+}
+nav .logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav ul li a:hover {
+    color: #ffcc00;
+}
+.nav-buttons button {
+    margin-left: 10px;
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.nav-buttons button:first-child { background-color: #28a745; color: white; }
+.nav-buttons button:first-child:hover { background-color: #218838; }
+.nav-buttons button:last-child { background-color: #007bff; color: white; }
+.nav-buttons button:last-child:hover { background-color: #0056b3; }
+
+/* Sections */
+section {
+    padding: 60px 20px;
+}
+
+/* Home */
+#home {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+}
+#home img {
+    width: 400px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* About */
+#about {
+    background-color: #ffe6e6;
+}
+#about img {
+    width: 400px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* Services */
+#services {
+    background-color: #e6f7ff;
+}
+.service-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: translateY(-10px);
+}
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Contact */
+#contact {
+    background-color: #fff0e6;
+}
+#contact button {
+    padding: 12px 25px;
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#contact button:hover {
+    background-color: #e65c00;
+}/* General */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #f0f2f5;
+}
+
+/* Navbar */
+nav {
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+}
+nav .logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav ul li a:hover {
+    color: #ffcc00;
+}
+.nav-buttons button {
+    margin-left: 10px;
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.nav-buttons button:first-child { background-color: #28a745; color: white; }
+.nav-buttons button:first-child:hover { background-color: #218838; }
+.nav-buttons button:last-child { background-color: #007bff; color: white; }
+.nav-buttons button:last-child:hover { background-color: #0056b3; }
+
+/* Sections */
+section {
+    padding: 60px 20px;
+}
+
+/* Home */
+#home {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+}
+#home img {
+    width: 400px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* About */
+#about {
+    background-color: #ffe6e6;
+}
+#about img {
+    width: 400px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* Services */
+#services {
+    background-color: #e6f7ff;
+}
+.service-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: translateY(-10px);
+}
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Contact */
+#contact {
+    background-color: #fff0e6;
+}
+#contact button {
+    padding: 12px 25px;
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#contact button:hover {
+    background-color: #e65c00;
+}
